@@ -1,0 +1,15 @@
+# appmgr — Unified Linux App & Package Manager (GUI + TUI + CLI)
+
+> appmgr is a lightweight, zero-dependency Python + GTK4/Libadwaita tool that lets Linux users view, search, install, update, and cleanly uninstall applications across every package manager and portable app folder in one place.
+
+## Supported Sources
+- System packages: `dnf` (Fedora/RHEL), `apt` (Ubuntu/Debian), `pacman` (Arch/Manjaro)
+- Universal app stores: `flatpak`, `snap`
+- Portable apps: `~/Apps`, `~/Applications`, and `.AppImage` files in `~/.local/bin`
+- Developer & CLI tools: `pip`, `pipx`, `npm`, `pnpm`, `cargo`
+
+## Key Capabilities
+- Dual interface: Native GTK4/Libadwaita GUI (`appmgr --gui`) + Terminal TUI (`appmgr`) + scriptable CLI (`appmgr list|search|install|uninstall|update|cleanup`).
+- Automatic cleanup of orphaned `.desktop` files, wrapper scripts, and `update-desktop-database` refresh after uninstalling apps so removed apps disappear from the GNOME App Grid.
+- Protected OS package guardrails (`kernel`, `systemd`, `gnome-shell`, `dnf`, etc.) to prevent beginners from breaking their system.
+- Graphical `pkexec` authentication in GUI mode and native `sudo` in terminal mode.
