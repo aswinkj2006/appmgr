@@ -4,6 +4,12 @@ A unified package and application manager for Linux. View, search, install, upda
 
 Available as a native GTK4 / Libadwaita desktop app (`appmgr --gui`), an interactive terminal UI (`appmgr`), and a scriptable CLI.
 
+## Screenshots
+
+| Installed Apps | Install New Packages |
+| :---: | :---: |
+| ![appmgr installed apps view across flatpak and dnf](1.png) | ![appmgr install search view](2.png) |
+
 ## Supported Sources
 
 `appmgr` automatically detects which package managers are present on your machine:
