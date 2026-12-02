@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>appmgr — Unified Linux App &amp; Package Manager</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10141B" />
+      <stop offset="100%" stop-color="#181F2A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3584E4" />
+      <stop offset="100%" stop-color="#2EC27E" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#2D3748" stroke-width="2" />
+
+  <!-- Left: Identity & Value -->
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="236" height="36" rx="18" fill="#1E293B" stroke="#3584E4" stroke-opacity="0.6" stroke-width="1.5" />
+    <text x="118" y="24" text-anchor="middle" fill="#62A0EA" font-family="-apple-system, BlinkMacSystemFont, 'Cantarell', 'Segoe UI', sans-serif" font-size="18" font-weight="700">GTK4 · TUI · CLI</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Cantarell', 'Segoe UI', sans-serif" font-size="62" font-weight="800" letter-spacing="-1.5">appmgr</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Cantarell', 'Segoe UI', sans-serif" font-size="22" font-weight="400">One unified interface for system packages, Flatpak,</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Cantarell', 'Segoe UI', sans-serif" font-size="22" font-weight="400">Snap, AppImages, and language tools on Linux.</text>
+
+    <!-- Mode pills -->
+    <g transform="translate(0, 232)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="176" height="40" rx="10" fill="#1B2432" stroke="#3584E4" stroke-width="1.5" />
+      <text x="88" y="26" text-anchor="middle" fill="#99C1F1">appmgr --gui</text>
+
+      <rect x="190" y="0" width="136" height="40" rx="10" fill="#1B2432" stroke="#2EC27E" stroke-width="1.5" />
+      <text x="258" y="26" text-anchor="middle" fill="#8FF0A4">appmgr</text>
+
+      <rect x="340" y="0" width="166" height="40" rx="10" fill="#1B2432" stroke="#F6D32D" stroke-width="1.5" />
+      <text x="423" y="26" text-anchor="middle" fill="#F9F06B">appmgr list</text>
+    </g>
+  </g>
+
+  <!-- Right: Unified Source Adapter Matrix -->
+  <g transform="translate(650, 48)">
+    <rect x="0" y="0" width="486" height="324" rx="20" fill="#141923" stroke="#2E3748" stroke-width="2" />
+    <text x="28" y="42" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Cantarell', 'Segoe UI', sans-serif" font-size="18" font-weight="700">AUTO-DETECTED SOURCE ADAPTERS</text>
+    <line x1="0" y1="62" x2="486" y2="62" stroke="#2E3748" stroke-width="1.5" />
+
+    <!-- Row 1: System -->
+    <g transform="translate(28, 86)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">
+      <text x="0" y="24" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="600">System</text>
+      <rect x="128" y="0" width="88" height="36" rx="8" fill="#1E2F26" stroke="#2EC27E" stroke-width="1.5" />
+      <text x="172" y="24" text-anchor="middle" fill="#8FF0A4">dnf</text>
+      <rect x="230" y="0" width="88" height="36" rx="8" fill="#1E2F26" stroke="#2EC27E" stroke-width="1.5" />
+      <text x="274" y="24" text-anchor="middle" fill="#8FF0A4">apt</text>
+      <rect x="332" y="0" width="98" height="36" rx="8" fill="#1E2F26" stroke="#2EC27E" stroke-width="1.5" />
+      <text x="381" y="24" text-anchor="middle" fill="#8FF0A4">pacman</text>
+    </g>
+
+    <!-- Row 2: Universal & Local -->
+    <g transform="translate(28, 146)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">
+      <text x="0" y="24" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="600">Sandboxed</text>
+      <rect x="128" y="0" width="104" height="36" rx="8" fill="#1C293D" stroke="#3584E4" stroke-width="1.5" />
+      <text x="180" y="24" text-anchor="middle" fill="#99C1F1">flatpak</text>
+      <rect x="246" y="0" width="82" height="36" rx="8" fill="#2F261A" stroke="#F6D32D" stroke-width="1.5" />
+      <text x="287" y="24" text-anchor="middle" fill="#F9F06B">snap</text>
+      <rect x="342" y="0" width="88" height="36" rx="8" fill="#2F261A" stroke="#F6D32D" stroke-width="1.5" />
+      <text x="386" y="24" text-anchor="middle" fill="#F9F06B">local</text>
+    </g>
+
+    <!-- Row 3: Language & CLI -->
+    <g transform="translate(28, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">
+      <text x="0" y="24" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="600">Dev Tools</text>
+      <rect x="128" y="0" width="88" height="36" rx="8" fill="#2B1F38" stroke="#C061CB" stroke-width="1.5" />
+      <text x="172" y="24" text-anchor="middle" fill="#DC8ADD">pipx</text>
+      <rect x="230" y="0" width="88" height="36" rx="8" fill="#35201D" stroke="#E66100" stroke-width="1.5" />
+      <text x="274" y="24" text-anchor="middle" fill="#FFBE6F">npm</text>
+      <rect x="332" y="0" width="98" height="36" rx="8" fill="#35201D" stroke="#E66100" stroke-width="1.5" />
+      <text x="381" y="24" text-anchor="middle" fill="#FFBE6F">cargo</text>
+    </g>
+
+    <!-- Footer safety note -->
+    <line x1="0" y1="268" x2="486" y2="268" stroke="#2E3748" stroke-width="1.5" />
+    <text x="28" y="302" fill="#8FF0A4" font-family="-apple-system, BlinkMacSystemFont, 'Cantarell', 'Segoe UI', sans-serif" font-size="18" font-weight="600">Protected OS package guards · Orphan .desktop cleanup</text>
+  </g>
+</svg>
